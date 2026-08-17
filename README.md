@@ -19,3 +19,7 @@ The number of notebooks that fit in a box is __. There are __ notebooks left ove
 
 ### Author:
 Rivkah Moana Alohanani B. Sendon      Grade 8 - Sampaguita
+
+### Repository Link:
+
+https://github.com/rivkahhh/lt1
